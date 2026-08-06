@@ -51,13 +51,15 @@
 
         <p>Drivable uses Supabase as its authentication, database, file-storage, and synchronization service provider. Information stored by Supabase is handled on Drivable's behalf to provide these features.</p>
 
-        <h3>Web Profile Information</h3>
-        <p>If you use Drivable on the web, you may optionally save a display name, profile location, avatar, banner, and preferences. These items are associated with your private Drivable account. Profile images are stored privately and accessed using time-limited links.</p>
+        <h3>Profile Information</h3>
+        <p>If you use a Drivable account in the iOS app or on the web, you may optionally save and edit a display name, profile location, avatar, banner, and preferences. These items synchronize through your private Drivable account so changes made on one platform can be reflected on the other.</p>
+
+        <p>When you choose an avatar or banner in the iOS app, Drivable accesses only the image you select and uploads a processed copy to Supabase. Profile images are stored in a private bucket associated with your account and are displayed using authenticated or time-limited access. Replacing or removing a profile image updates the profile record and removes the previous image from active use.</p>
 
         <h3>Retention and Deletion</h3>
         <p>Local trip information remains on your device until you delete it or remove the app, subject to iOS backup and restore behavior.</p>
 
-        <p>Cloud-synchronized information remains associated with your account until you delete individual activities or delete your account. You can initiate permanent account deletion from <strong>Settings → Drivable Account → Delete Account</strong> in the iOS app. Account deletion removes your Drivable authentication account, synchronized activities, web profile, and stored web profile images from Drivable's cloud service.</p>
+        <p>Cloud-synchronized information remains associated with your account until you delete individual activities or delete your account. You can initiate permanent account deletion from <strong>Settings → Drivable Account → Delete Account</strong> in the iOS app. Account deletion removes your Drivable authentication account, synchronized activities, profile, and stored profile images from Drivable's cloud service.</p>
 
         <p>Deleting your cloud account does not automatically erase drives or attached photos stored locally on your iPhone. You can continue using those local drives, delete them individually, or remove the app to remove its local app data.</p>
 
@@ -74,7 +76,7 @@
         <p>Drivable does not make your synchronized drives public. If you choose the Share action, Drivable creates a drive summary and presents the iOS share sheet. Information leaves Drivable only when you explicitly choose a destination, and the receiving app or service handles that information under its own privacy policy.</p>
 
         <h3>Your Choices</h3>
-        <p>You can use Drivable without an account, leave Cloud Sync disabled, sign out, delete synchronized activities, or permanently delete your account. You can control location access in iOS Settings. Disabling location access prevents new drive recording but does not prevent you from viewing and managing existing local trips.</p>
+        <p>You can use Drivable without an account, leave Cloud Sync disabled, edit or remove profile information and images, sign out, delete synchronized activities, or permanently delete your account. You can control location access in iOS Settings. Disabling location access prevents new drive recording but does not prevent you from viewing and managing existing local trips.</p>
 
         <h3>Children</h3>
         <p>Drivable is not directed to children and does not knowingly collect personal information from children.</p>
