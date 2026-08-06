@@ -27,20 +27,39 @@
 
     <main class="text">
         <h2>Drivable Privacy Policy</h2>
-        <p><strong>Effective date:</strong> July 15, 2026</p>
+        <p><strong>Effective date:</strong> August 7, 2026</p>
 
         <p>Drivable is a drive tracking app by Lutjen Lee. This policy explains what information the app handles, why it is used, where it is stored, and the choices available to you.</p>
 
         <h3>Information Drivable Uses</h3>
         <p>When you start a drive, Drivable uses your precise device location to record your route, distance, duration, speed, and related trip statistics. Location may continue to be used in the background while an active drive recording is in progress, so the app can keep recording if you lock your phone or leave the app. Drivable does not record a route when there is no active drive.</p>
 
-        <p>You may optionally give a trip a custom name and attach photos to it. Drivable uses Apple's system photo picker, which gives the app access only to the photos you explicitly select. Drivable does not request broad access to browse your photo library.</p>
+        <p>You may optionally give a trip a custom name, import timestamped GPX activities, and attach photos to a locally stored drive. Drivable uses Apple's system photo picker, which gives the app access only to photos you explicitly select.</p>
 
-        <h3>How Your Information Is Stored</h3>
-        <p>Trip routes, statistics, custom names, and selected photos are stored locally on your device. The current version of Drivable does not require an account, does not sync this information to a Drivable server, and does not sell your data.</p>
+        <h3>Accounts and Cloud Sync</h3>
+        <p>Creating a Drivable account is optional. You can record and manage drives locally without an account.</p>
+
+        <p>If you explicitly enable Cloud Sync and sign in, Drivable uploads the following information to your private account:</p>
+        <ul>
+            <li>Your account email address and account identifier.</li>
+            <li>Existing and future drive routes, including precise latitude, longitude, timestamps, speed readings, and route-segment information.</li>
+            <li>Drive statistics such as distance, duration, average speed, and top speed.</li>
+            <li>Trip names, GPX source information, bookmarks, and archive status.</li>
+        </ul>
+
+        <p>This information is used only to provide account authentication, backup, synchronization, and access through the Drivable web interface. Photos attached to drives in the iOS app remain stored locally on your device and are not uploaded by Cloud Sync.</p>
+
+        <p>Drivable uses Supabase as its authentication, database, file-storage, and synchronization service provider. Information stored by Supabase is handled on Drivable's behalf to provide these features.</p>
+
+        <h3>Web Profile Information</h3>
+        <p>If you use Drivable on the web, you may optionally save a display name, profile location, avatar, banner, and preferences. These items are associated with your private Drivable account. Profile images are stored privately and accessed using time-limited links.</p>
 
         <h3>Retention and Deletion</h3>
-        <p>Saved trip information remains on your device until you delete it. Deleting a trip in Drivable also deletes the photos attached to that trip from Drivable's local storage; it does not delete the original photos from your Photos library. Removing the app removes its local app data, subject to the backup and restore behavior managed by iOS.</p>
+        <p>Local trip information remains on your device until you delete it or remove the app, subject to iOS backup and restore behavior.</p>
+
+        <p>Cloud-synchronized information remains associated with your account until you delete individual activities or delete your account. You can initiate permanent account deletion from <strong>Settings → Drivable Account → Delete Account</strong> in the iOS app. Account deletion removes your Drivable authentication account, synchronized activities, web profile, and stored web profile images from Drivable's cloud service.</p>
+
+        <p>Deleting your cloud account does not automatically erase drives or attached photos stored locally on your iPhone. You can continue using those local drives, delete them individually, or remove the app to remove its local app data.</p>
 
         <h3>Maps</h3>
         <p>Drivable uses Apple MapKit to display maps and recorded routes. Apple's handling of information used to provide Apple Maps is governed by <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple's Privacy Policy</a>.</p>
@@ -48,23 +67,23 @@
         <h3>Live Activities</h3>
         <p>Drivable may show a Live Activity while a drive is active. The Live Activity displays drive information such as elapsed time, distance, and speed so you can see useful stats while recording.</p>
 
-        <h3>Tracking and Advertising</h3>
-        <p>Drivable does not use third-party advertising, does not track you across apps or websites, and does not use your data for advertising.</p>
+        <h3>Tracking, Advertising, and Sale of Data</h3>
+        <p>Drivable does not use third-party advertising, does not track you across apps or websites, and does not sell your personal information. Account and drive information is used for Drivable app functionality, security, synchronization, and support.</p>
 
         <h3>Sharing</h3>
-        <p>Drivable does not automatically share your trip information or selected photos with Lutjen Lee or third parties. If you choose the Share action, Drivable creates a drive summary and presents the iOS share sheet. Information leaves Drivable only when you explicitly choose a destination, and the receiving app or service handles that information under its own privacy policy.</p>
+        <p>Drivable does not make your synchronized drives public. If you choose the Share action, Drivable creates a drive summary and presents the iOS share sheet. Information leaves Drivable only when you explicitly choose a destination, and the receiving app or service handles that information under its own privacy policy.</p>
 
         <h3>Your Choices</h3>
-        <p>You can control location access in iOS Settings. If you turn off location access, Drivable will not be able to record drives, but you can still view and manage trips already stored on your device. You choose which photos to attach through the system photo picker, can remove attached photos by deselecting them, and can delete saved trips in the app.</p>
+        <p>You can use Drivable without an account, leave Cloud Sync disabled, sign out, delete synchronized activities, or permanently delete your account. You can control location access in iOS Settings. Disabling location access prevents new drive recording but does not prevent you from viewing and managing existing local trips.</p>
 
         <h3>Children</h3>
         <p>Drivable is not directed to children and does not knowingly collect personal information from children.</p>
 
         <h3>Changes</h3>
-        <p>This privacy policy may be updated if Drivable changes how it handles information. Updates will be posted on this page.</p>
+        <p>This policy may be updated if Drivable changes how it handles information. Updates will be posted on this page with a revised effective date.</p>
 
         <h3>Contact</h3>
-        <p>If you have questions about this privacy policy, contact Lutjen Lee at <a href="mailto:lutjenlee15@gmail.com">lutjenlee15@gmail.com</a>.</p>
+        <p>If you have questions about this policy or your data, contact Lutjen Lee at <a href="mailto:lutjenlee15@gmail.com">lutjenlee15@gmail.com</a>.</p>
     </main>
 </body>
 </html>
