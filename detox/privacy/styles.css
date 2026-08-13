@@ -1,0 +1,292 @@
+:root {
+    --blue: #1d9bf0;
+    --ink: #14202b;
+    --muted: #647583;
+    --line: #e1e8ed;
+    --surface: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    background: var(--surface);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: var(--surface);
+}
+
+a {
+    color: inherit;
+}
+
+.app-shell {
+    min-height: 100vh;
+}
+
+.topbar {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    height: 64px;
+    border-bottom: 1px solid var(--line);
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+.topbar-inner {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 22px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: var(--ink);
+    font-size: 22px;
+    font-weight: 720;
+    letter-spacing: -0.7px;
+    text-decoration: none;
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 34px;
+    height: 34px;
+    flex: none;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background: #111111;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.top-nav {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-left: auto;
+}
+
+.top-nav a {
+    color: #52636f;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.top-nav a:hover,
+.top-nav a:focus-visible {
+    color: var(--blue);
+}
+
+.privacy-shell {
+    width: min(890px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 32px 0 72px;
+}
+
+.subpage-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 22px;
+    padding: 5px 0 25px;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-kicker {
+    display: block;
+    margin-bottom: 9px;
+    color: var(--blue);
+    font-size: 11.5px;
+    font-weight: 650;
+    line-height: 1;
+}
+
+.subpage-header h1 {
+    margin: 0;
+    font-size: 34px;
+    font-weight: 680;
+    line-height: 1.05;
+    letter-spacing: -1.35px;
+}
+
+.subpage-header p {
+    max-width: 590px;
+    margin: 8px 0 0;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.privacy-header time {
+    flex: none;
+    margin-bottom: 2px;
+    color: #7a8b96;
+    font-size: 10px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.privacy-intro {
+    margin: 0;
+    padding: 0 0 27px;
+    border-bottom: 1px solid var(--line);
+    color: #405562;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.privacy-section {
+    padding: 27px 0;
+    border-bottom: 1px solid var(--line);
+    background: var(--surface);
+}
+
+.privacy-section h2 {
+    margin: 0 0 13px;
+    color: var(--ink);
+    font-size: 18px;
+    letter-spacing: -0.35px;
+}
+
+.privacy-section p,
+.privacy-section li {
+    color: #647783;
+    font-size: 12px;
+    line-height: 1.7;
+}
+
+.privacy-section p {
+    margin: 10px 0 0;
+}
+
+.privacy-section ul {
+    margin: 12px 0 4px;
+    padding-left: 20px;
+}
+
+.privacy-section li + li {
+    margin-top: 5px;
+}
+
+.privacy-section strong {
+    color: #405562;
+}
+
+.privacy-section a,
+.privacy-contact a {
+    color: var(--blue);
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.privacy-section a:hover,
+.privacy-section a:focus-visible,
+.privacy-contact a:hover,
+.privacy-contact a:focus-visible {
+    text-decoration: underline;
+}
+
+.privacy-contact {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    padding: 27px 0 0;
+    color: var(--blue);
+}
+
+.contact-icon {
+    display: grid;
+    place-items: center;
+    width: 24px;
+    height: 24px;
+    flex: none;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.privacy-contact h2 {
+    margin: 0;
+    color: #263b48;
+    font-size: 14px;
+}
+
+.privacy-contact p {
+    margin: 5px 0 0;
+    color: #667b88;
+    font-size: 11.5px;
+}
+
+@media (max-width: 640px) {
+    .topbar {
+        height: 58px;
+    }
+
+    .topbar-inner {
+        padding: 0 15px;
+    }
+
+    .brand {
+        font-size: 19px;
+    }
+
+    .brand-mark {
+        width: 31px;
+        height: 31px;
+    }
+
+    .top-nav {
+        gap: 16px;
+    }
+
+    .privacy-shell {
+        width: min(100% - 24px, 890px);
+        padding: 24px 0 48px;
+    }
+
+    .subpage-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+    }
+
+    .subpage-header h1 {
+        font-size: 30px;
+    }
+
+    .privacy-header time {
+        margin-top: 12px;
+    }
+
+    .privacy-intro,
+    .privacy-section {
+        padding-top: 24px;
+        padding-bottom: 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
